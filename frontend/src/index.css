@@ -1,0 +1,108 @@
+:root {
+  --encre: #17302b;
+  --gris: #54685f;
+  --fond: #e4ede8;
+  --papier: #ffffff;
+  --vert: #0b6e4f;
+  --jaune: #ffd34e;
+  --rouge: #b3261e;
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  background: var(--fond);
+  color: var(--encre);
+  font: 1rem/1.55 'Bricolage Grotesque', system-ui, sans-serif;
+}
+
+main { max-width: 60rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+
+h1 { font-size: 2.25rem; font-weight: 800; line-height: 1.1; margin-bottom: 1rem; }
+h2 { font-size: 1.4rem; font-weight: 800; line-height: 1.2; margin-bottom: 0.5rem; }
+h3 { font-size: 1.15rem; font-weight: 600; }
+
+a { color: var(--vert); }
+section { margin-top: 2.5rem; }
+
+:focus-visible { outline: 3px solid var(--vert); outline-offset: 2px; }
+
+.discret { color: var(--gris); }
+.erreur { color: var(--rouge); font-weight: 600; margin: 0.75rem 0; }
+.etoiles { color: var(--vert); letter-spacing: 0.1em; }
+.badge { background: var(--jaune); color: var(--encre); border-radius: 3px; padding: 0.1rem 0.5rem; margin-left: 0.75rem; }
+
+/* Barre de navigation */
+.navbar { background: var(--vert); padding: 0.9rem 1.25rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem 2rem; }
+.navbar nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+.navbar a, .navbar .lien { color: var(--papier); text-decoration: none; }
+.navbar a.active, .navbar nav a:hover, .navbar .lien:hover { text-decoration: underline; text-underline-offset: 0.35em; text-decoration-thickness: 2px; }
+.navbar :focus-visible { outline-color: var(--jaune); }
+.marque { font-size: 1.5rem; font-weight: 800; }
+
+/* Boutons */
+button, .bouton { background: var(--vert); color: var(--papier); border: 2px solid var(--vert); border-radius: 4px; padding: 0.55rem 1.1rem; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+button:hover, .bouton:hover { background: var(--encre); border-color: var(--encre); }
+button:disabled { opacity: 0.55; cursor: not-allowed; }
+.secondaire { background: transparent; color: var(--vert); }
+.secondaire:hover { color: var(--papier); }
+.lien, .lien:hover { background: none; border: 0; padding: 0; color: var(--vert); font-weight: 400; text-decoration: underline; }
+.danger, .danger:hover { color: var(--rouge); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; margin-top: 0.75rem; }
+.entete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 1rem; margin-bottom: 1rem; }
+
+/* Formulaires */
+form { display: grid; gap: 1rem; justify-items: start; margin-top: 1rem; }
+form h1 { margin-bottom: 0; }
+form .actions, form .erreur { margin: 0; }
+.etroit { max-width: 34rem; margin-top: 0; }
+.champ { display: grid; gap: 0.3rem; width: 100%; font-weight: 600; }
+.champ input, .champ textarea { width: 100%; padding: 0.6rem 0.7rem; font: inherit; font-weight: 400; color: inherit; background: var(--papier); border: 1px solid var(--gris); border-radius: 4px; }
+
+/* Billet : talon jaune, perforation, contenu */
+.ticket { display: grid; grid-template-columns: 8.5rem 1fr; background: var(--papier); border-radius: 6px; margin-bottom: 1rem; }
+.talon { position: relative; display: flex; flex-direction: column; justify-content: center; padding: 1.25rem; background: var(--jaune); border-right: 2px dashed var(--papier); border-radius: 6px 0 0 6px; line-height: 1.25; }
+.talon strong { font-size: 3rem; font-weight: 800; line-height: 1; }
+.talon::before, .talon::after { content: ''; position: absolute; right: -0.6rem; width: 1.1rem; height: 1.1rem; border-radius: 50%; background: var(--fond); }
+.talon::before { top: -0.55rem; }
+.talon::after { bottom: -0.55rem; }
+.ticket-contenu { padding: 1.5rem 1.75rem; }
+.ticket-contenu > p { margin-top: 0.35rem; max-width: 65ch; }
+.ticket h2 { margin: 0; }
+.ticket h1 { margin-bottom: 0.5rem; }
+
+/* Connexion et inscription : le même billet, en plus grand */
+.acces { grid-template-columns: 17rem 1fr; max-width: 50rem; margin: 8vh auto 0; }
+.acces .talon { justify-content: flex-end; gap: 0.75rem; padding: 2rem 1.75rem; font-size: 1.1rem; }
+.acces .talon strong { font-size: 3.75rem; }
+.acces form { margin: 0; padding: 2.25rem; }
+
+/* Listes et colonnes */
+.colonnes { display: grid; grid-template-columns: 1fr 1fr; gap: 0 3rem; }
+.lignes { list-style: none; padding: 0; margin-bottom: 1rem; }
+.lignes li { padding: 0.9rem 0; border-bottom: 1px solid #b9cbc2; }
+.lignes .actions { margin-top: 0.25rem; }
+
+/* Carte de membre */
+.carte { max-width: 26rem; aspect-ratio: 1.586; display: flex; flex-direction: column; padding: 1.5rem; margin-bottom: 2.5rem; background: var(--vert); color: var(--papier); border-radius: 14px; border-bottom: 1.1rem solid var(--jaune); }
+.carte-club { font-size: 1.25rem; font-weight: 800; margin-bottom: auto; }
+.carte-nom { font-size: 1.75rem; font-weight: 800; line-height: 1.15; }
+.carte-pied { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin-top: 0.75rem; font-size: 0.9rem; }
+
+/* Tableau des membres */
+.tableau { overflow-x: auto; background: var(--papier); border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 0.8rem 1.1rem; text-align: left; border-bottom: 1px solid var(--fond); }
+td .actions { margin: 0; }
+
+@media (max-width: 44rem) {
+  .colonnes, .acces { grid-template-columns: 1fr; }
+  .ticket:not(.acces) { grid-template-columns: 6.5rem 1fr; }
+  .talon { padding: 1rem; }
+  .ticket-contenu { padding: 1.1rem 1.25rem; }
+  .acces { margin-top: 0; }
+  .acces .talon { padding: 1.5rem; border-right: 0; border-bottom: 2px dashed var(--papier); border-radius: 6px 6px 0 0; }
+  .acces .talon::before, .acces .talon::after { top: auto; bottom: -0.55rem; right: -0.55rem; }
+  .acces .talon::before { right: auto; left: -0.55rem; }
+  .acces form { padding: 1.5rem; }
+}
