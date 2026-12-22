@@ -5,9 +5,9 @@
 
 | Livrable | Lien |
 |---|---|
-| Dépôt GitHub | _à compléter_ |
-| Site (Vercel) | _à compléter_ |
-| API (Render) | _à compléter_ |
+| Dépôt GitHub | https://github.com/Mohamed-ncib19/projet-MERN |
+| Site (Vercel) | https://agora-club-drab.vercel.app |
+| API (Render) | https://agora-club-api.onrender.com |
 
 ## 1. Sujet
 

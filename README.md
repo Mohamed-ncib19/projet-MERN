@@ -2,8 +2,8 @@
 
 Application web MERN (MongoDB, Express, React, Node.js) qui gère les membres, les événements, les ateliers et les avis d'un club étudiant. Projet du cours MERN, École Polytechnique de Sousse.
 
-- **Site en ligne (Vercel)** : _à compléter_
-- **API en ligne (Render)** : _à compléter_
+- **Site en ligne (Vercel)** : https://agora-club-drab.vercel.app
+- **API en ligne (Render)** : https://agora-club-api.onrender.com
 
 ## Fonctionnalités
 
