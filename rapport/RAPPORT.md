@@ -1,6 +1,6 @@
 # Agora : rapport de projet MERN
 
-**Étudiant(e)** : _à compléter_
+**Étudiant(e)** : Mohamed Ncib
 **Enseignant** : Dr. Abdelweheb GUEDDES, École Polytechnique de Sousse
 
 | Livrable | Lien |
