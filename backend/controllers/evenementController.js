@@ -56,7 +56,8 @@ export const participer = async (req, res) => {
     return res.status(409).json({ message: 'Cet événement est complet' });
   }
 
-  evenement.participants.push(req.membre._id);
+  // addToSet et non push : pas de doublon, même en cas de double clic
+  evenement.participants.addToSet(req.membre._id);
   await evenement.save();
   res.json(evenement);
 };
